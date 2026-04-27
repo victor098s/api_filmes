@@ -1,0 +1,195 @@
+.card {
+  background-color: rgb(67, 67, 68);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  color: #fff;
+  max-width: 240px;
+  max-height: 400px;
+  min-height: 400px;
+  box-shadow: 0px 3px 30px 0px rgba(255, 252, 252, 0.15);
+  transition:
+    transform 0.3s,
+    background-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #302e2e;
+}
+
+.title {
+  font-size: 16px;
+}
+
+.cards .imgs {
+  height: 100%;
+  width: 200px;
+  border-radius: 5px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 2rem;
+}
+
+input {
+  width: 320px;
+  height: 32px;
+  border-radius: 8px;
+  padding-left: 10px;
+  outline: none;
+  border: none;
+}
+
+input::placeholder {
+  color: #282727;
+}
+
+input:focus {
+  outline: 2px solid #578fff;
+}
+
+.btnSubmit {
+  width: 100px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4a85d8;
+  color: #ffffff;
+  transition:
+    transform 0.3s,
+    background-color 0.3s;
+}
+
+.btnSubmit:hover {
+  transform: translateY(-3px);
+  background-color: #26518c;
+}
+
+.inputsDePesquisa {
+  display: flex;
+  justify-content: center;
+  padding-top: 1rem;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 81.63vh;
+  justify-content: center;
+  position: relative;
+}
+
+
+
+.containerFilmeInfo {
+  width: 800px;
+  height: 600px;
+  background: linear-gradient(#000000, #111111, #232323);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  position: absolute;
+  padding: 1rem;
+  justify-content: space-between;
+}
+
+.containerFilmeInfo button {
+  height: 32px;
+  width: 280px;
+  border-radius:8px;
+  background-color: #005ddf;
+  border: none;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s ;
+}
+
+.containerFilmeInfo span {
+  color: #005ddf;
+}
+
+.containerFilmeInfo button:hover{
+  background-color: #1c29a1;
+  color: #ffffff;
+  transform: translateY(-5px);
+}
+
+.containerFilmeInfo img {
+  width: 200px;
+  height: auto;
+  margin: 1rem;
+  border-radius: 8px;
+}
+
+.containerFilmeInfo a {
+  text-decoration: none;
+  color: #83a8ff;
+  transition: color 0.3s;
+}
+
+.containerFilmeInfo a:hover{
+  color: #005ddf;
+}
+
+footer {
+  background-color: #222222;
+  display: flex;
+  padding: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+@media (max-width: 480px) {
+  input {
+    width: 250px;
+    height: 32px;
+    border-radius: 8px;
+    padding-left: 10px;
+    outline: none;
+    border: none;
+  }
+
+  .card {
+    background-color: rgb(67, 67, 68);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    color: #fff;
+    max-width: 100px;
+    max-height: 155px;
+    min-height: 165px;
+    box-shadow: 0px 3px 30px 0px rgba(255, 252, 252, 0.15);
+    transition:
+      transform 0.3s,
+      background-color 0.3s;
+  }
+
+  .cards .imgs {
+    height: 100%;
+    width: 75px;
+    border-radius: 5px;
+    margin: 3px;
+  }
+
+  .title {
+    font-size: 8px;
+  }
+
+  .card h4 {
+    font-size: 7px;
+  }
+}
